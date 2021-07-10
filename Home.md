@@ -1,4 +1,4 @@
-## UI
+## UI (Outdated - From the first try)
 ### Login (changed to signin/signup)
 ![](https://cdn.discordapp.com/attachments/847093632787677224/851310847464701962/unknown.png)
 ### Employee/Manager Login
